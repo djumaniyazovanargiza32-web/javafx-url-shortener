@@ -1,0 +1,96 @@
+.root-pane {
+    -fx-background-color: #1e1f24;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.header-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.header-subtitle {
+    -fx-text-fill: #9aa0a6;
+    -fx-font-size: 13px;
+}
+
+.form-card {
+    -fx-background-color: #282a32;
+    -fx-background-radius: 12;
+    -fx-padding: 22;
+}
+
+.field-label {
+    -fx-text-fill: #d0d3d9;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.custom-input {
+    -fx-background-color: #1e1f24;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #6c727f;
+    -fx-background-radius: 8;
+    -fx-border-color: #3c404b;
+    -fx-border-radius: 8;
+    -fx-padding: 10 12;
+    -fx-font-size: 14px;
+}
+
+.custom-input:focused {
+    -fx-border-color: #ff6b4a;
+}
+
+.add-btn {
+    -fx-background-color: #ff6b4a;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 11 20;
+    -fx-cursor: hand;
+}
+
+.add-btn:hover {
+    -fx-background-color: #ff5530;
+}
+
+.status-error {
+    -fx-text-fill: #ff5c5c;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.status-success {
+    -fx-text-fill: #4cd964;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.links-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.links-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.link-item-card {
+    -fx-background-color: #282a32;
+    -fx-background-radius: 10;
+    -fx-padding: 12 16;
+    -fx-border-color: #343742;
+    -fx-border-radius: 10;
+}
+
+.link-short {
+    -fx-text-fill: #ff6b4a;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.link-full {
+    -fx-text-fill: #9aa0a6;
+    -fx-font-size: 12px;
+}

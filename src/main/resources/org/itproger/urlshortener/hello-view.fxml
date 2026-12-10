@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="500.0" prefWidth="760.0" styleClass="root-pane" stylesheets="@style.css"
+            xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.itproger.urlshortener.HelloController">
+    <top>
+        <VBox spacing="4.0" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="16.0" left="28.0" right="28.0" top="24.0"/>
+            </padding>
+            <Label styleClass="header-title" text="URL Shortener"/>
+            <Label styleClass="header-subtitle" text="Enter a full URL and assign a unique short alias"/>
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="24.0" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="24.0" left="28.0" right="28.0" top="4.0"/>
+            </padding>
+
+            <!-- Left column: form -->
+            <VBox prefWidth="320.0" spacing="14.0" styleClass="form-card">
+                <VBox spacing="6.0">
+                    <Label styleClass="field-label" text="Full URL"/>
+                    <TextField fx:id="fullUrlField" promptText="https://www.youtube.com/" styleClass="custom-input"/>
+                </VBox>
+
+                <VBox spacing="6.0">
+                    <Label styleClass="field-label" text="Short Name"/>
+                    <TextField fx:id="shortNameField" promptText="e.g. yt" styleClass="custom-input"/>
+                </VBox>
+
+                <Label fx:id="statusLabel" minHeight="20.0" wrapText="true"/>
+
+                <Button maxWidth="Infinity" onAction="#onAddLinkClick" styleClass="add-btn" text="Add"/>
+            </VBox>
+
+            <!-- Right column: saved links list -->
+            <VBox spacing="10.0" HBox.hgrow="ALWAYS">
+                <Label styleClass="field-label" text="Saved Links"/>
+                <ScrollPane fitToWidth="true" styleClass="links-scroll" VBox.vgrow="ALWAYS">
+                    <content>
+                        <VBox fx:id="linksContainer" spacing="10.0">
+                            <padding>
+                                <Insets right="6.0"/>
+                            </padding>
+                        </VBox>
+                    </content>
+                </ScrollPane>
+            </VBox>
+        </HBox>
+    </center>
+</BorderPane>
